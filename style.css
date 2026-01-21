@@ -45,7 +45,7 @@ a:hover{
   background-color: brown;
   cursor: pointer;
 }
-.menu{
+.menu-icon{
     display: none;
 }
 .logo-group{
@@ -280,6 +280,7 @@ a:hover{
     }
     .hero-section{
         flex-direction: column-reverse;
+        width: auto;
     }
     .hero-right{
         width: 100%;
@@ -318,10 +319,13 @@ a:hover{
     .image{
         width: 100%;
     }
-    .section-benefit{
+    .section-fit{
         flex-direction: column;
         padding-left: 20px;
         padding-right: 20px;
+    }
+    .section-benefit{
+        flex-direction: column;
     }
     .section-benefit-one {
      margin-left: 0;
@@ -369,6 +373,7 @@ a:hover{
     width: 100%;
 }
 }
+
 
 
 
